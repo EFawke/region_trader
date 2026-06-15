@@ -7,10 +7,12 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "list": "node app.js list"
   },
   "dependencies": {
     "axios": "^1.17.0",
+    "cli-progress": "^3.12.0",
     "express": "^5.2.1"
   }
 }
